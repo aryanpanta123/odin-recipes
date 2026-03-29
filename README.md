@@ -1,1 +1,1 @@
-# odin-recipes
+This current project is a HTML test on the topic of recipes
